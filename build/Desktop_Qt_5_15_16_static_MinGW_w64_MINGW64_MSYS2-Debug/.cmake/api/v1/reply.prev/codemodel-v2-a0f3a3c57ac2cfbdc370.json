@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1dcd1c3e4716e4904671.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "MFP_Front_loader",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "MFP_Front_loader::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MFP_Front_loader-Debug-1596a0dfb3c82b66fc13.json",
+					"name" : "MFP_Front_loader",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MFP_Front_loader_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MFP_Front_loader_autogen-Debug-0f681cdbc4d944426835.json",
+					"name" : "MFP_Front_loader_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "MFP_Front_loader_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-MFP_Front_loader_autogen_timestamp_deps-Debug-379668c8d5b743d37dc9.json",
+					"name" : "MFP_Front_loader_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/ASUS/Desktop/Front_loader_proj/MFP_Front_loader/build/Desktop_Qt_5_15_16_static_MinGW_w64_MINGW64_MSYS2-Debug",
+		"source" : "C:/Users/ASUS/Desktop/Front_loader_proj/MFP_Front_loader"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}
