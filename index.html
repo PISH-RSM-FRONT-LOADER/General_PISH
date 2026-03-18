@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трактор — Интерфейс оператора</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="night text-white min-h-screen flex flex-col">
+
+    <!-- ШАПКА -->
+    <header class="bg-black py-3 px-6 flex items-center justify-between border-b border-green-500">
+        <div class="flex items-center gap-4">
+            <div class="text-3xl font-bold text-green-400">ТРАКТОР</div>
+            <div class="text-xl mono" id="rpm">1248 <span class="text-sm">об/мин</span></div>
+        </div>
+        <div class="flex items-center gap-6 text-sm">
+            <div class="flex items-center gap-2">
+                <span class="text-green-400">●</span>
+                <span>CAN J1939</span>
+            </div>
+            <div class="bg-red-600 text-white px-4 py-1 rounded font-bold error-flash" id="errors-count">
+                Ошибок: 2
+            </div>
+            <button onclick="resetErrors()" 
+                    class="bg-red-700 hover:bg-red-600 px-6 py-2 rounded text-sm font-bold">
+                СБРОС ОШИБОК
+            </button>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <div class="flex flex-1 overflow-hidden">
+        
+        <!-- БОКОВАЯ НАВИГАЦИЯ -->
+        <div class="w-56 bg-black border-r border-green-500 flex flex-col p-2">
+            <button onclick="switchTab(0)" class="tab-btn tab-active flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-0">
+                <span class="text-2xl">🏠</span>
+                <span class="font-medium">Главная</span>
+            </button>
+            <button onclick="switchTab(1)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-1">
+                <span class="text-2xl">📊</span>
+                <span class="font-medium">Мониторинг датчиков</span>
+            </button>
+            <button onclick="switchTab(2)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-2">
+                <span class="text-2xl">💡</span>
+                <span class="font-medium">Освещение</span>
+            </button>
+            <button onclick="switchTab(3)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-3">
+                <span class="text-2xl">🚜</span>
+                <span class="font-medium">Фронтальный погрузчик</span>
+            </button>
+            <button onclick="switchTab(4)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-4">
+                <span class="text-2xl">🔧</span>
+                <span class="font-medium">Исполнительные механизмы</span>
+            </button>
+            <button onclick="switchTab(5)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-5">
+                <span class="text-2xl">⚠️</span>
+                <span class="font-medium">Диагностика</span>
+            </button>
+            <button onclick="switchTab(6)" class="tab-btn flex items-center gap-3 px-6 py-4 rounded mb-1 text-left" id="tab-6">
+                <span class="text-2xl">📡</span>
+                <span class="font-medium">Телеметрия</span>
+            </button>
+            
+            <div class="mt-auto p-4 text-xs text-gray-400">
+                Время: <span id="time">17:02</span><br>
+                Версия ПО: 2.4.1
+            </div>
+        </div>
+
+        <!-- КОНТЕНТ СТРАНИЦ -->
+        <div class="flex-1 overflow-auto p-6" id="content">
+            <div id="page-0" class="tab-page">
+                <!-- Содержимое страницы 1 - Главная -->
+            </div>
+            <div id="page-1" class="tab-page hidden">
+                <!-- Содержимое страницы 2 - Мониторинг -->
+            </div>
+            <div id="page-2" class="tab-page hidden">
+                <!-- Содержимое страницы 3 - Освещение -->
+            </div>
+            <div id="page-3" class="tab-page hidden">
+                <!-- Содержимое страницы 4 - ПНУ -->
+            </div>
+            <div id="page-4" class="tab-page hidden">
+                <!-- Содержимое страницы 5 - Исполнительные -->
+            </div>
+            <div id="page-5" class="tab-page hidden">
+                <!-- Содержимое страницы 6 - Диагностика -->
+            </div>
+            <div id="page-6" class="tab-page hidden">
+                <!-- Содержимое страницы 7 - Телеметрия -->
+            </div>
+        </div>
+    </div>
+
+    <!-- НИЖНЯЯ СТРОКА СТАТУСА -->
+    <footer class="bg-black py-2 px-6 text-xs flex items-center justify-between text-gray-400 border-t border-green-500">
+        <div>ЗНУ: 74% • ПНУ: Плавающий • Муфта: ВКЛ</div>
+        <div class="flex gap-8">
+            <span>ДХО: ВКЛ</span>
+            <span>Задний ход: ВЫКЛ</span>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

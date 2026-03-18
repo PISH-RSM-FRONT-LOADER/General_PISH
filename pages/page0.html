@@ -1,0 +1,108 @@
+<div class="grid grid-cols-2 gap-6">
+    <!-- Температуры -->
+    <div class="bg-zinc-900 rounded-2xl p-6">
+        <h2 class="text-green-400 text-lg mb-4">ТЕМПЕРАТУРЫ</h2>
+        <div class="grid grid-cols-3 gap-6">
+            <div class="text-center">
+                <div class="w-28 h-28 mx-auto rounded-full border-8 border-green-400 flex items-center justify-center text-3xl mono">92°</div>
+                <div class="mt-3 text-sm">Масло</div>
+            </div>
+            <div class="text-center">
+                <div class="w-28 h-28 mx-auto rounded-full border-8 border-yellow-400 flex items-center justify-center text-3xl mono">68°</div>
+                <div class="mt-3 text-sm">Гидравлика</div>
+            </div>
+            <div class="text-center">
+                <div class="w-28 h-28 mx-auto rounded-full border-8 border-green-400 flex items-center justify-center text-3xl mono">+18°</div>
+                <div class="mt-3 text-sm">Окружающая</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Уровни -->
+    <div class="bg-zinc-900 rounded-2xl p-6">
+        <h2 class="text-green-400 text-lg mb-4">УРОВНИ</h2>
+        <div class="space-y-6">
+            <div>
+                <div class="flex justify-between text-sm mb-1">
+                    <span>Топливо (левый бак)</span>
+                    <span class="mono">68 %</span>
+                </div>
+                <div class="h-6 bg-gray-700 rounded-full overflow-hidden">
+                    <div class="h-full bg-green-400 w-[68%]"></div>
+                </div>
+            </div>
+            <div>
+                <div class="flex justify-between text-sm mb-1">
+                    <span>Охлаждающая жидкость</span>
+                    <span class="mono">91 %</span>
+                </div>
+                <div class="h-6 bg-gray-700 rounded-full overflow-hidden">
+                    <div class="h-full bg-green-400 w-[91%]"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Давления -->
+    <div class="bg-zinc-900 rounded-2xl p-6 col-span-2 grid grid-cols-3 gap-6">
+        <div>
+            <div class="text-sm mb-2">Давление рулевое</div>
+            <div class="mono text-5xl text-green-400">142</div>
+            <div class="text-xs">бар</div>
+            <div class="h-3 bg-green-500 rounded mt-3 w-4/5"></div>
+        </div>
+        <div>
+            <div class="text-sm mb-2">Пневмосистема</div>
+            <div class="mono text-5xl text-green-400">8.4</div>
+            <div class="text-xs">бар</div>
+            <div class="h-3 bg-green-500 rounded mt-3 w-3/4"></div>
+        </div>
+        <div>
+            <div class="text-sm mb-2">Гидроцилиндры стрелы</div>
+            <div class="flex gap-4">
+                <div class="text-center">
+                    <div class="mono text-4xl text-green-400">218</div>
+                    <div class="text-[10px]">Левый</div>
+                </div>
+                <div class="text-center">
+                    <div class="mono text-4xl text-green-400">215</div>
+                    <div class="text-[10px]">Правый</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЗНУ + Педали -->
+    <div class="bg-zinc-900 rounded-2xl p-6 col-span-2">
+        <div class="grid grid-cols-2 gap-8">
+            <div>
+                <h3 class="text-green-400">ЗНУ</h3>
+                <div class="flex items-end gap-8 mt-6">
+                    <div class="flex-1">
+                        <div class="text-6xl mono text-yellow-400">74%</div>
+                        <div class="text-sm">Положение</div>
+                    </div>
+                    <div class="flex-1">
+                        <div class="text-6xl mono text-green-400">2.8 кН</div>
+                        <div class="text-sm">Усилие</div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-green-400">Педали</h3>
+                <div class="mt-4 space-y-3">
+                    <div class="flex justify-between items-center">
+                        <span>Акселератор Л</span>
+                        <div class="h-4 bg-green-400 w-3/4 rounded"></div>
+                        <span class="mono w-12 text-right">68%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>Акселератор П</span>
+                        <div class="h-4 bg-green-400 w-1/2 rounded"></div>
+                        <span class="mono w-12 text-right">42%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

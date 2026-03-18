@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+body { 
+    font-family: 'Roboto', sans-serif; 
+}
+
+.mono { 
+    font-family: 'Roboto Mono', monospace; 
+}
+
+.tab-active {
+    background-color: #00ff00;
+    color: #000;
+    font-weight: 700;
+}
+
+.gauge {
+    background: conic-gradient(#00ff00 0deg 220deg, #333 220deg 360deg);
+}
+
+.night {
+    background-color: #001133;
+}
+
+.value-big {
+    font-size: 3.5rem;
+    line-height: 1;
+}
+
+.error-flash {
+    animation: flash 1s infinite;
+}
+
+@keyframes flash {
+    0%, 100% { background-color: #ff0000; }
+    50% { background-color: #ff8800; }
+}
